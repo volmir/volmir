@@ -29,6 +29,7 @@ I am particularly interested in software architecture, algorithm design, mathema
 
 - [Dalt Framework](https://habr.com/en/articles/322836/) — PHP framework architecture.
 - [Web development experience in creating the Words Combination game](https://habr.com/ru/articles/347852/) — word-search algorithms and optimization.
+- [Bubble sort and binary search in PHP](https://habr.com/ru/articles/324792/) — algorithm implementation, unit testing, and performance benchmarks.
 
 ## Professional profile
 
