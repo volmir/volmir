@@ -12,7 +12,6 @@ I am particularly interested in software architecture, algorithm design, mathema
 - **Databases:** MySQL, PostgreSQL, Redis, MongoDB
 - **Infrastructure:** Docker, Linux, Nginx, AWS, CI/CD
 - **Engineering:** OOP, SOLID, design patterns, refactoring, automated testing, static analysis
-- **Additional development:** Kotlin, Android, Jetpack Compose, Python
 - **Development workflows:** AI-assisted software engineering and collaborative development
 
 ## Selected open-source projects
